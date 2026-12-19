@@ -26,9 +26,13 @@ Frontend (React) → API Gateway → Microservices
 ![Frontend Live](./screenshots/frontend.png)
 
 ### 4. Backend Services (`3001–3004`)
+## User service
 ![Backend Services](./screenshots/user.png)
+## Products service
 ![Backend Services](./screenshots/products.PNG)
+## Orders service
 ![Backend Services](./screenshots/orders.PNG)
+## Cart service
 ![Backend Services](./screenshots/cart.PNG)
 
 
