@@ -14,6 +14,24 @@ Frontend (React) → API Gateway → Microservices
                                     └── Order Service (3004)
 ```
 
+## Deployment Screenshots
+
+### 1. Docker Hub Repositories
+![Docker Hub](./screenshots/dockerhub.png)
+
+### 2. Terraform Provisioning & Outputs
+![Terraform Apply](./screenshots/terraform_apply.png)
+
+### 3. Frontend Live (`http://13.207.61.175:3000`)
+![Frontend Live](./screenshots/frontend.png)
+
+### 4. Backend Services (`3001–3004`)
+![Backend Services](./screenshots/user.png)
+![Backend Services](./screenshots/products.PNG)
+![Backend Services](./screenshots/orders.PNG)
+![Backend Services](./screenshots/cart.PNG)
+
+
 ## 🔧 Technology Stack
 
 ### Backend
